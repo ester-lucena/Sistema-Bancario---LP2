@@ -43,6 +43,13 @@ public class main {
 				break;
 				
 			case 2:
+				System.out.println("Digite o número da conta:");
+				int número = leitor.nextInt();
+				
+				System.out.println("Digite o valor do depósito:");
+				double valor = leitor.nextDouble();
+				
+				banco.realizarDeposito(número, valor);
 				
 				break;
 				

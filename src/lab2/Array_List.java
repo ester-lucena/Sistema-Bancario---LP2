@@ -19,4 +19,21 @@ public class Array_List {
 		return conta;
 	}
 	
+	public Conta buscarConta(int número) {
+		int índice = número - 102;
+		if (índice >= 0 && índice < contas.size()) {
+            return contas.get(índice);
+        }
+        System.out.println("Conta não encontrada!");
+        return null;
+	}
+	
+	public void realizarDeposito(int número, double valor) {
+		Conta conta = buscarConta(número);
+		if (conta != null) {
+            conta.depositar(valor);
+		}
+		
+	}
+	
 }
