@@ -26,9 +26,20 @@ public class main {
 			System.out.println("--------------------------------------------------------------");
 			n = leitor.nextInt();
 			
+			Array_List banco = new Array_List();
+			
 			switch(n){
 			case 1:
-
+				System.out.println("Digite o nome do cliente: ");
+				String cliente = leitor.nextLine();
+				
+				System.out.println("Digite o tipo da conta:"
+						+ "1 - Conta Corrente "
+						+ "2 - Conta Poupança");
+				int tipo = leitor.nextInt();
+				
+				banco.criarConta(cliente, tipo);
+				
 				break;
 				
 			case 2:
