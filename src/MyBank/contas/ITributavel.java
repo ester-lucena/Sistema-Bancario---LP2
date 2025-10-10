@@ -1,4 +1,4 @@
-package lab2;
+package MyBank.contas;
 
 public interface ITributavel {
 	

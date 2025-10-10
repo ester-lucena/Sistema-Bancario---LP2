@@ -1,6 +1,11 @@
-package lab2;
+package MyBank.sistema;
 
 import java.util.ArrayList;
+
+import MyBank.contas.Conta;
+import MyBank.contas.ContaCorrente;
+import MyBank.contas.ContaPoupança;
+import MyBank.contas.ITributavel;
 
 public class Array_List {
 	private ArrayList<Conta> contas = new ArrayList<>();

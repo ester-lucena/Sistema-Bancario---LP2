@@ -1,6 +1,8 @@
-package lab2;
+package MyBank.ui;
 
 import java.util.Scanner;
+
+import MyBank.sistema.Array_List;
 
 public class main {
 

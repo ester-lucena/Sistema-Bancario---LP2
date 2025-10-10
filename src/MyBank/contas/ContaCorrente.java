@@ -1,4 +1,4 @@
-package lab2;
+package MyBank.contas;
 
 public class ContaCorrente extends Conta implements ITributavel{
 	

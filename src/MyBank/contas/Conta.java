@@ -1,4 +1,4 @@
-package lab2;
+package MyBank.contas;
 
 public abstract class Conta {
 	protected String cliente;
