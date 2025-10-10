@@ -7,14 +7,16 @@ public class ContaCorrente extends Conta implements ITributavel{
 	}
 
 	@Override
-	public double sacar(double valor) {
+	public boolean sacar(double valor) {
 		double total = valor + (valor * 0.05);
 		if(saldo >= total) {
 			saldo -= total;
+			return true;
 		} else {
 			System.out.println("Saldo insuficiente para o saque!");
+			return false;
 		}
-		return 0;
+		
 	}
 
 	@Override

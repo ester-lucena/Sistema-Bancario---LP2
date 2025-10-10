@@ -10,6 +10,8 @@ public class main {
 		System.out.println("       Seja bem vindo ao MyBank");
 		System.out.println("==========================================");
 		
+		Array_List banco = new Array_List();
+		
 		Scanner leitor = new Scanner(System.in);
 		int n = 0;
 		do {
@@ -25,17 +27,19 @@ public class main {
 			System.out.println("  Qual ação deseja realizar (digite o número respectivo): ");
 			System.out.println("--------------------------------------------------------------");
 			n = leitor.nextInt();
+			leitor.nextLine();
 			
-			Array_List banco = new Array_List();
+			int número;
+			double valor;
 			
 			switch(n){
 			case 1:
 				System.out.println("Digite o nome do cliente: ");
 				String cliente = leitor.nextLine();
 				
-				System.out.println("Digite o tipo da conta:"
-						+ "1 - Conta Corrente "
-						+ "2 - Conta Poupança");
+				System.out.println("Digite o tipo da conta:\n"
+						+ "1 - Conta Corrente\n"
+						+ "2 - Conta Poupança\n");
 				int tipo = leitor.nextInt();
 				
 				banco.criarConta(cliente, tipo);
@@ -44,33 +48,50 @@ public class main {
 				
 			case 2:
 				System.out.println("Digite o número da conta:");
-				int número = leitor.nextInt();
+				número = leitor.nextInt();
 				
 				System.out.println("Digite o valor do depósito:");
-				double valor = leitor.nextDouble();
+				valor = leitor.nextDouble();
 				
 				banco.realizarDeposito(número, valor);
 				
 				break;
 				
 			case 3:
+				System.out.println("Digite o número da conta:");
+				número = leitor.nextInt();
+				
+				System.out.println("Digite o valor do saque:");
+				valor = leitor.nextDouble();
+				
+				banco.realizarSaque(número, valor);
 				
 				break;
 				
 			case 4:
+				System.out.println("Digite o número da conta (origem):");
+				int origem_num =  leitor.nextInt();
+				
+				System.out.println("Digite o nome da conta (destino):");
+				int destino_num = leitor.nextInt();
+				
+				System.out.println("Digite o valor a ser transferido:");
+				valor = leitor.nextDouble();
+				
+				banco.realizarTransferencia(origem_num, destino_num, valor);
 				
 				break;
 				
 			case 5:
-				
+				banco.listarContas();
 				break;
 				
 			case 6:
-				
+				banco.calcularTributos();
 				break;
 				
 			case 7:
-				
+				System.out.println("Encerrando sistema......");
 				break;
 				
 			default:

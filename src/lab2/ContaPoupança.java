@@ -7,13 +7,16 @@ public class ContaPoupança extends Conta{
 	}
 
 	@Override
-	public double sacar(double valor) {
+	public boolean sacar(double valor) {
 		if(saldo >= valor) {
 			saldo -= valor;
+			System.out.println("Saque de R$" + valor + " realizado com sucesso!");
+			return true;
 		} else {
 			System.out.println("Saldo insuficiente para o saque!");
+			return false;
 		}
-		return 0;
+		
 	}
 
 	@Override
@@ -21,6 +24,7 @@ public class ContaPoupança extends Conta{
 		if(saldo >= valor) {
 			saldo -= valor;
 			destino.depositar(valor);
+			System.out.println("Transferência de R$" + valor + " realizada com sucesso!");
 		} else {
 			System.out.println("Saldo insuficiente para a transferência!");
 		}
